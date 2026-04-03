@@ -4,18 +4,21 @@ import { defineConfig } from '@playwright/test';
 // Export configuration
 export default defineConfig({
 
-  // 👉 Test files location
+  // Test files location
   testDir: './tests',
 
-  // 👉 Browser settings
+  //  Browser settings
   use: {
     headless: false, // browser visible
     viewport: { width: 1280, height: 720 },
+    screenshot: 'on',
+    video: 'on',
   },
 
-  // 👉 Reporter
+  // 
   reporter: [
     ['list'],
     ['html', { open: 'never' }]
   ],
 });
+
